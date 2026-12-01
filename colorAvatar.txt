@@ -1,0 +1,9 @@
+var colors = [
+    "linear-gradient(to bottom right, #2b7fff, #155dfc)",
+    "linear-gradient(to bottom right, #fe9a00, #f54a00)",
+    "linear-gradient(to bottom right, #00bc7d, #009689)",
+    "linear-gradient(to bottom right, #8e51ff, #9810fa)",
+    "linear-gradient(to bottom right, #615fff, #7f22fe)",
+    "linear-gradient(to bottom right, #ff2056, #e60076)",
+    "linear-gradient(to bottom right, #e12afb, #e60076)"
+];
